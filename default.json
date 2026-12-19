@@ -29,6 +29,20 @@
       ],
       "depNameTemplate": "@opencode/plugin",
       "datasourceTemplate": "npm"
+    },
+    {
+      "customType": "regex",
+      "description": "READMEに書いた@tobilu/qmdのバージョン固定を更新する（npm -g で入れるためpackage.jsonに依存がない）",
+      "fileMatch": [
+        "^README\\.md$",
+        "^tools/cli/llm-wiki/README\\.md$",
+        "^tools/cli/qmd/README\\.md$"
+      ],
+      "matchStrings": [
+        "@tobilu/qmd@(?<currentValue>[0-9][0-9.]*)"
+      ],
+      "depNameTemplate": "@tobilu/qmd",
+      "datasourceTemplate": "npm"
     }
   ]
 }
